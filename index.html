@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>מתמטיקה עם ברק רוט | שיעורים פרטיים אונליין</title>
-<meta name="description" content="שיעורים פרטיים במתמטיקה בזום עם ברק רוט לחטיבה ולתיכון, כולל הכנה לבגרות ב־3, 4 ו־5 יחידות">
+<meta name="description" content="שיעורים פרטיים במתמטיקה בזום עם ברק רוט, מהנדס חשמל ומחשבים. הסברים בגובה העיניים, המחשות והכנה לבגרות ב־3, 4 ו־5 יחידות. שיעור ניסיון ב־75 ₪.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700&amp;display=swap">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
@@ -65,10 +65,38 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
 #solution .walk-layout svg{margin:.5rem auto 0}
 #walksteps{min-width:0;margin:.5rem 0 0;padding-inline-start:1.5rem}
 @media(max-width:650px){.walk-layout{grid-template-columns:1fr;gap:.65rem}#solution .walk-layout svg{max-width:300px!important}#controls button{font-size:.84rem}}
+
+/* Personal introduction and clear teaching proposition */
+.hero{gap:4%;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center}
+.hero-intro{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}
+.hero-intro .portrait{width:136px;height:136px;flex:0 0 136px;object-fit:cover;border:3px solid var(--paper);box-shadow:0 0 0 1px var(--grid)}
+.hero-intro .eyebrow,.hero-credential{display:block}
+.hero-credential{font-size:.95rem;margin-top:.35rem}
+.hero-copy h1{margin:.4rem 0 .85rem}
+.hero-tagline{font-size:clamp(1.3rem,2.8vw,1.65rem);font-weight:700;color:var(--teal);line-height:1.35;margin:.35rem 0 .6rem}
+.hero-description{margin:.5rem 0 .85rem;line-height:1.55}
+.levels{font-size:.93rem;font-weight:600;margin:.8rem 0 .55rem}
+.teaching-method,.faq,.final-cta{border-top:2px solid;padding:2rem 0}
+.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.method-grid article{border-inline-start:3px solid var(--grid);padding-inline-start:1rem}
+.method-number{font-size:.95rem;color:var(--clay);font-weight:700;direction:ltr}
+.method-grid h3{font-size:1.2rem;margin:.3rem 0 .4rem}
+.method-grid p,.faq p{margin:.4rem 0}
+.faq details{padding:.8rem 0;border-bottom:1px solid var(--grid)}
+.faq summary{padding:.2rem 0}
+.final-cta{text-align:center}
+.floating-whatsapp{position:fixed;inset-inline-start:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:.55rem;padding:.65rem .95rem;min-height:48px;background:var(--teal);color:var(--paper);font-weight:700;text-decoration:none;border-radius:999px;box-shadow:0 3px 12px #182e432e;z-index:10;font-size:.9rem}
+.floating-whatsapp svg{width:25px;height:25px;flex:none}
+body{padding-bottom:76px}
+@media(max-width:650px){.hero{grid-template-columns:1fr;gap:1.7rem}.hero-intro .portrait{width:112px;height:112px;flex-basis:112px}.hero-intro{gap:.8rem}.method-grid{grid-template-columns:1fr;gap:1rem}.floating-whatsapp{inset-inline-start:.7rem;bottom:calc(.7rem + env(safe-area-inset-bottom,0px));width:50px;height:50px;min-height:50px;justify-content:center;padding:0}.floating-whatsapp span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 </style>
 <header><strong>ברק רוט</strong><a href="tel:+972542049240" dir="ltr">054-204-9240</a></header>
-<main><section class="hero"><div><span class="eyebrow">שיעורים פרטיים לחטיבה ולתיכון</span>
-<img class="portrait" src="barak.jpg" width="92" height="92" alt="ברק רוט"><h1>מתמטיקה<br><mark>עם ברק</mark></h1>
+<main><section class="hero"><div class="hero-copy">
+<div class="hero-intro"><img class="portrait" src="barak.jpg" width="136" height="136" alt="ברק רוט"><div><span class="eyebrow">שיעורים פרטיים לחטיבה ולתיכון</span><span class="hero-credential">ברק רוט · מהנדס חשמל ומחשבים</span></div></div>
+<h1>מתמטיקה<br><mark>עם ברק</mark></h1>
+<p class="hero-tagline">לא רק לדעת לפתור. להבין למה.</p>
+<p class="hero-description">שיעורים פרטיים בגישה אישית, עם הסברים בגובה העיניים, המחשות ויזואליות וחשיבה מתמטית.</p>
+<p class="levels">לחטיבה ולתיכון · הכנה לבגרות ב־3, 4 ו־5 יחידות</p>
 <div class="lesson-pricing">
   <p class="lesson-mode">כל השיעורים מתקיימים בזום</p>
   <p class="regular-price">שיעור של 60 דקות – <strong>150 ₪</strong></p>
@@ -159,7 +187,13 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
 })();
 </script></section>
 <section class="details"><div><h2>על מה נעבוד?</h2><ul><li>השלמת פערים בחומר של החטיבה והתיכון</li><li>תרגול שאלות משיעורי הבית והכנה למבחנים</li><li>הכנה לבגרות במתמטיקה ב־3, 4 ו־5 יחידות</li></ul></div>
-<div><h2>נעים להכיר</h2><p>אני ברק רוט, מהנדס חשמל ומחשבים. אני מלמד תלמידי חטיבה ותיכון בזום, כולל הכנה לבגרות עד 5 יחידות.</p></div></section><section class="details"><div><h2>מה להביא לשיעור הראשון?</h2><p>אפשר לשלוח לי תרגיל שנתקעתם בו או להביא מבחן שחזר. גם אם קשה להגיד בדיוק איפה הסתבכתם, נמצא יחד מאיפה להתחיל.</p></div><div><h2>ומה בסוף השיעור?</h2><p>תנסו לפתור שאלה דומה בעצמכם. נראה איזה צעד כבר מסתדר ומה כדאי לתרגל עד הפעם הבאה.</p></div></section>
+<div><h2>נעים להכיר</h2><p>אני ברק רוט, מהנדס חשמל ומחשבים עם ניסיון מקצועי בפיתוח תוכנה בתעשיית ההייטק.</p><p>הגישה שלי למתמטיקה היא להבין את ההיגיון שמאחורי הנוסחאות, לפרק בעיות מורכבות לצעדים פשוטים וללמוד בקצב שמתאים לכל תלמיד ותלמידה.</p></div></section>
+<section class="teaching-method" aria-labelledby="method-heading"><h2 id="method-heading">איך לומדים איתי?</h2><div class="method-grid">
+<article><span class="method-number" aria-hidden="true">01</span><h3>מבינים את הרעיון</h3><p>מתחילים מהבסיס ומבינים למה משתמשים בכל נוסחה, ולא רק איך מציבים בה מספרים.</p></article>
+<article><span class="method-number" aria-hidden="true">02</span><h3>פותרים יחד</h3><p>מפרקים תרגילים לשלבים, נעזרים בשרטוטים ובהמחשות ופותרים בקצב שמתאים לתלמיד.</p></article>
+<article><span class="method-number" aria-hidden="true">03</span><h3>מנסים לבד</h3><p>מתרגלים שאלה דומה באופן עצמאי כדי לזהות מה כבר ברור ומה עוד צריך לחזק.</p></article>
+</div></section>
+<section class="details zoom-details"><div><h2>איך נראה שיעור בזום?</h2><p>נפגשים אחד על אחד בשיחת זום, עובדים יחד על תרגילים ומשתמשים בשיתוף מסך ובהמחשות כדי להסביר את דרך הפתרון. אפשר לשאול שאלות בכל שלב.</p></div><div><h2>מה צריך כדי להתחיל?</h2><p>מחשב עם חיבור לאינטרנט, מחברת וכלי כתיבה. אפשר לשלוח לי מראש צילום של תרגיל, מבחן או נושא שתרצו לחזק.</p></div></section><section class="details"><div><h2>מה להביא לשיעור הראשון?</h2><p>אפשר לשלוח לי תרגיל שנתקעתם בו או להביא מבחן שחזר. גם אם קשה להגיד בדיוק איפה הסתבכתם, נמצא יחד מאיפה להתחיל.</p></div><div><h2>ומה בסוף השיעור?</h2><p>תנסו לפתור שאלה דומה בעצמכם. נראה איזה צעד כבר מסתדר ומה כדאי לתרגל עד הפעם הבאה.</p></div></section>
 <section class="sample"><h2>נסו רגע בעצמכם</h2><p>הלכתם 3 מטרים צפונה ואז 4 מטרים מזרחה. כמה מטרים תחסכו אם תחזרו לנקודת ההתחלה בקו ישר במקום לחזור באותה דרך?</p><details><summary>רמז קטן</summary><p>ציירו את שתי ההליכות כמו האות ר׳ וחברו את נקודות הקצה. איזו צלע במשולש היא הדרך הישירה?</p></details><details id="solution"><summary>נפתור יחד</summary>
 <div id="controls" hidden><span aria-live="polite" id="counter"></span><div><button type="button" id="nextStep">השלב הבא</button> <button type="button" id="autoWalk">הריצו הכול</button> <button type="button" id="resetWalk">מההתחלה</button></div></div>
 <div class="walk-layout">
@@ -192,5 +226,15 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
  document.querySelector('#controls').hidden=false;
  render();
 })();
-</script></section></main>
-<footer><a href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לפרטים ולתיאום שיעור</a></footer></html>
+</script></section>
+<section class="faq" aria-labelledby="faq-heading"><h2 id="faq-heading">שאלות נפוצות</h2>
+<details><summary>למי השיעורים מתאימים?</summary><p>לתלמידי חטיבה ותיכון שרוצים להשלים פערים, לתרגל לקראת מבחנים או להתכונן לבגרות במתמטיקה ב־3, 4 ו־5 יחידות.</p></details>
+<details><summary>האם כל השיעורים מתקיימים בזום?</summary><p>כן. כל השיעורים הם שיעורים פרטיים אישיים בזום, כך שאפשר ללמוד מהבית בלי נסיעות.</p></details>
+<details><summary>מה עושים בשיעור הניסיון?</summary><p>מכירים, מבינים את המטרות והקשיים, פותרים תרגילים יחד ובודקים איך נכון להמשיך ללמוד.</p></details>
+<details><summary>כמה עולה שיעור וכמה זמן הוא נמשך?</summary><p>שיעור רגיל של 60 דקות עולה 150 ₪. שיעור הניסיון הראשון נמשך גם הוא 60 דקות ועולה 75 ₪ – הנחה של 50%.</p></details>
+</section>
+<section class="final-cta" aria-labelledby="final-heading"><h2 id="final-heading">בואו נכיר בשיעור ניסיון</h2><p>אפשר לשלוח לי הודעה עם הכיתה, רמת הלימוד והנושא שתרצו לחזק.</p><a class="cta" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לתיאום שיעור ניסיון בוואטסאפ</a></section>
+</main>
+<footer><a href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לפרטים ולתיאום שיעור</a></footer>
+<a class="floating-whatsapp" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A" aria-label="שליחת הודעה לברק בוואטסאפ"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M9 8c-.7 0-1.1.6-1.1 1.3 0 2.6 3.3 5.8 5.9 5.8.8 0 1.5-.6 1.5-1.3l-2.2-1.2-.9.9c-1.3-.5-2.4-1.6-2.9-2.9l.9-.9L9 8Z"/></svg><span>דברו איתי בוואטסאפ</span></a>
+</html>
