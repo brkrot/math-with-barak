@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7faf8">
+  <meta name="description" content="ברק רוט – מהנדס חשמל ומחשבים, שיעורים פרטיים במתמטיקה לחטיבה ולתיכון ובתכנות לתלמידי תיכון וסטודנטים.">
+  <title>ברק רוט | שיעורים פרטיים במתמטיקה ובתכנות</title>
+  <style>
+    :root { --ink:#18372c; --text:#34483f; --muted:#64766d; --green:#27764e; --green-dark:#1c5c3b; --mint:#edf6f0; --line:#dce8e0; --white:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,"Noto Sans Hebrew",sans-serif; background:#f7faf8; color:var(--text); line-height:1.7; }
+    a { color:inherit; }
+    .container { width:min(1080px,calc(100% - 40px)); margin-inline:auto; }
+    header { background:rgba(255,255,255,.94); border-bottom:1px solid var(--line); }
+    .nav { display:flex; justify-content:space-between; align-items:center; min-height:76px; gap:20px; }
+    .brand { font-weight:800; color:var(--ink); font-size:1.17rem; text-decoration:none; }
+    .brand span { color:var(--muted); font-weight:400; font-size:.9rem; }
+    nav { display:flex; gap:22px; font-size:.91rem; }
+    nav a { text-decoration:none; color:var(--muted); }
+    nav a:hover { color:var(--green); }
+    .hero { padding:80px 0 86px; background:linear-gradient(145deg,#eef7f0 0%,#f8fbf8 65%,#eaf3ed 100%); }
+    .hero-inner { max-width:760px; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; color:var(--green); font-weight:700; font-size:.95rem; margin-bottom:22px; }
+    h1,h2,h3,p { margin-top:0; }
+    h1 { color:var(--ink); font-size:clamp(2.25rem,5.2vw,4.25rem); line-height:1.19; letter-spacing:-.035em; margin-bottom:22px; }
+    .lead { font-size:clamp(1.05rem,2vw,1.28rem); max-width:670px; color:#45594f; }
+    .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:49px; padding:11px 23px; border-radius:13px; font-size:1rem; font-weight:700; text-decoration:none; transition:transform .15s ease,background .15s ease; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary { background:var(--green); color:white; }
+    .btn-primary:hover { background:var(--green-dark); }
+    .btn-secondary { background:white; border:1px solid #d2e2d8; color:var(--ink); }
+    .micro { margin-top:20px; color:var(--muted); font-size:.91rem; }
+    section { padding:73px 0; }
+    .section-head { max-width:710px; margin-bottom:28px; }
+    h2 { color:var(--ink); font-size:clamp(1.65rem,3vw,2.25rem); line-height:1.32; margin-bottom:12px; }
+    .section-head p { color:var(--muted); font-size:1.06rem; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+    .subject { background:white; border:1px solid var(--line); border-radius:23px; padding:32px; box-shadow:0 7px 24px rgba(20,65,39,.035); }
+    .symbol { width:52px; height:52px; display:flex; align-items:center; justify-content:center; border-radius:15px; background:var(--mint); color:var(--green); font-size:1.6rem; margin-bottom:20px; }
+    h3 { color:var(--ink); font-size:1.37rem; margin-bottom:10px; }
+    .subject p { color:var(--muted); }
+    ul { padding-right:22px; padding-left:0; }
+    li { margin-bottom:8px; }
+    .subject .link { color:var(--green); font-weight:700; text-decoration:none; display:inline-block; margin-top:12px; }
+    .light { background:#eff6f1; }
+    .benefits { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .benefit { padding:10px 0; }
+    .benefit strong { display:block; color:var(--ink); margin-bottom:7px; font-size:1.1rem; }
+    .benefit p { color:var(--muted); margin:0; }
+    .about { max-width:790px; }
+    .about p { font-size:1.07rem; }
+    .note { color:var(--muted); }
+    .contact-wrap { text-align:center; background:var(--ink); color:white; border-radius:26px; padding:46px 24px; }
+    .contact-wrap h2 { color:white; }
+    .contact-wrap p { color:#d5e6dc; }
+    .contact-wrap .btn-primary { background:#53b87a; color:#103924; }
+    .contact-wrap .btn-primary:hover { background:#70cf93; }
+    .contact-wrap .phone { display:block; margin-top:19px; direction:ltr; unicode-bidi:embed; text-decoration:none; font-weight:700; }
+    footer { padding:30px 0 40px; text-align:center; font-size:.88rem; color:var(--muted); }
+    :focus-visible { outline:3px solid #83cda0; outline-offset:3px; }
+    @media(max-width:700px) { .nav { min-height:68px; } .brand span { display:none; } nav { gap:14px; font-size:.85rem; } .hero { padding:65px 0; } section { padding:54px 0; } .grid,.benefits { grid-template-columns:1fr; } .subject { padding:25px; } .benefits { gap:12px; } .buttons .btn { width:100%; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .btn { transition:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">ברק רוט <span>| שיעורים פרטיים</span></a>
+      <nav aria-label="ניווט ראשי">
+        <a href="#subjects">מה לומדים?</a>
+        <a href="#about">קצת עליי</a>
+        <a href="#contact">יצירת קשר</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow">✦ מהנדס חשמל ומחשבים</div>
+        <h1>מתמטיקה ותכנות,<br>בגובה העיניים.</h1>
+        <p class="lead">היי, אני ברק 👋<br>אני מהנדס חשמל ומחשבים, בעל ניסיון בפיתוח תוכנה ובהוראת תכנות. אני מעביר שיעורים פרטיים עם דגש על הבנה אמיתית, הסברים ברורים ותרגול בקצב שמתאים לכם.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D" target="_blank" rel="noopener noreferrer">שליחת הודעה בוואטסאפ ←</a>
+          <a class="btn btn-secondary" href="#subjects">מה אפשר ללמוד?</a>
+        </div>
+        <p class="micro">שיעורים בזום · יחס אישי · אפשרות לשיעור ניסיון במחיר היכרות</p>
+      </div>
+    </div>
+
+    <section id="subjects">
+      <div class="container">
+        <div class="section-head">
+          <h2>במה אוכל לעזור?</h2>
+          <p>שני תחומים, אותה גישה: להבין את העיקרון, לתרגל ולבנות ביטחון.</p>
+        </div>
+        <div class="grid">
+          <article class="subject">
+            <div class="symbol" aria-hidden="true">∑</div>
+            <h3>מתמטיקה</h3>
+            <p>לחטיבת ביניים ולתיכון, כולל 3, 4 ו־5 יחידות לימוד.</p>
+            <ul>
+              <li>הסבר נושאים שלא היו ברורים בכיתה</li>
+              <li>עזרה בתרגילים ובשיעורי בית</li>
+              <li>חיזוק יסודות והכנה למבחנים ולבגרויות</li>
+            </ul>
+            <a class="link" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%AA%D7%A2%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%91%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%20%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94" target="_blank" rel="noopener noreferrer">לפרטים על שיעורי מתמטיקה ←</a>
+          </article>
+          <article class="subject">
+            <div class="symbol" aria-hidden="true">&lt;/&gt;</div>
+            <h3>תכנות ומדעי המחשב</h3>
+            <p>לתלמידי תיכון וסטודנטים, עם ניסיון קודם בהוראת תכנות וניסיון מעשי בפיתוח תוכנה.</p>
+            <ul>
+              <li>Python, Java, C ו־C++</li>
+              <li>חשיבה אלגוריתמית והבנת קוד</li>
+              <li>עזרה בתרגילים, הכנה למבחנים ופתרון באגים</li>
+            </ul>
+            <a class="link" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%AA%D7%A2%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%91%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%20%D7%AA%D7%9B%D7%A0%D7%95%D7%AA" target="_blank" rel="noopener noreferrer">לפרטים על שיעורי תכנות ←</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="light">
+      <div class="container">
+        <div class="section-head"><h2>איך נראים השיעורים?</h2></div>
+        <div class="benefits">
+          <div class="benefit"><strong>💡 הסברים ברורים</strong><p>מפרקים נושאים מורכבים לצעדים שאפשר להבין וליישם.</p></div>
+          <div class="benefit"><strong>🎯 בקצב אישי</strong><p>מתחילים מהמקום שבו אתם נמצאים, בלי לחץ ובלי לדלג על פערים.</p></div>
+          <div class="benefit"><strong>✍️ לומדים דרך תרגול</strong><p>לא רק מקשיבים לפתרון, אלא מתרגלים איך לגשת לבד לשאלה הבאה.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about">
+        <h2>קצת עליי</h2>
+        <p>אני ברק רוט, מהנדס חשמל ומחשבים עם ניסיון מקצועי בפיתוח תוכנה ובהוראת תכנות.</p>
+        <p>אני אוהב לפרק בעיות מורכבות, להסביר את הדרך לפתרון ולעזור לתלמידים להבין <strong>למה</strong> משהו עובד — ולא רק לזכור איך פותרים.</p>
+        <p class="note">בשיעורי מתמטיקה אני מביא את הרקע ההנדסי והמתמטי שלי; בשיעורי תכנות גם ניסיון מהעבודה ומההוראה.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <div class="contact-wrap">
+        <h2>רוצים לשמוע עוד?</h2>
+        <p>כתבו לי מה אתם לומדים, באיזו כיתה או קורס ואיפה אתם צריכים עזרה — ונראה יחד איך להתקדם.</p>
+        <a class="btn btn-primary" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%20%D7%A4%D7%A8%D7%98%D7%99" target="_blank" rel="noopener noreferrer">דברו איתי בוואטסאפ ←</a>
+        <a class="phone" href="tel:+972542049240">054-204-9240</a>
+        <p style="margin:12px 0 0;font-size:.92rem">אפשרות לשיעור ניסיון במחיר היכרות</p>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year">2026</span> ברק רוט · שיעורים פרטיים במתמטיקה ובתכנות</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
