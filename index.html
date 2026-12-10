@@ -33,7 +33,7 @@ svg{width:100%;display:block}
 figcaption{text-align:center;font-weight:bold}
 .details{display:grid;grid-template-columns:1fr 1fr;gap:8%;border-top:2px solid;padding:2rem 0}
 ul{padding-inline-start:1.3rem}li::marker{color:var(--clay)}
-footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem}.footer-price{margin-block-start:.4rem}
+footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem}
 @media(max-width:650px){.hero,.details{grid-template-columns:1fr;gap:1.7rem}figure{max-width:320px;width:96%;margin:auto}header{font-size:.92rem}}
 #replay{display:block;margin:.5rem auto 0;font:inherit;font-size:.9rem;color:var(--teal);background:var(--paper);border:1px solid currentColor;border-radius:4px;padding:.2rem .7rem;cursor:pointer}
  .portrait{width:92px;height:92px;border-radius:50%;object-fit:cover}.sample{border-top:2px solid;padding:2rem 0;max-width:100%}.sample details{padding:.6rem 0;border-bottom:1px solid var(--grid)}summary{cursor:pointer;color:var(--teal);font-weight:bold}#solution button{font:inherit;color:var(--teal);background:var(--paper);border:1px solid var(--teal);border-radius:5px;padding:.3em .65em;margin:.4em 0;cursor:pointer}#solution button:disabled{opacity:.5}#walksteps li{margin:.5rem 0}#counter{font-size:.9rem} #solution svg{margin:1rem auto;direction:ltr}#solution path[data-at]{stroke-dasharray:1;stroke-dashoffset:0}#solution [data-at]{visibility:hidden}#solution [data-at].shown{visibility:visible}#walksteps .equation{display:block;direction:ltr;unicode-bidi:isolate;text-align:center;font-size:clamp(1rem,3.8vw,1.25rem);font-weight:600;margin:.5rem 0;padding:.25rem;background:rgba(199,217,219,.25);border-radius:5px}#controls{margin-top:1rem}#controls>div{display:flex;flex-wrap:wrap;gap:.5rem}#controls[hidden]{display:none}@media(prefers-reduced-motion:no-preference){#solution path[data-at].enter{animation:drawWalk 1.15s ease-in-out both}#solution text[data-at].enter,#walksteps li.enter{animation:appear .45s ease-out both}@keyframes drawWalk{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
@@ -44,15 +44,15 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
 .trial-offer{margin-top:.8rem;padding:.65rem .9rem;border-inline-start:4px solid var(--gold);background:rgba(239,198,88,.18);border-radius:4px}
 .trial-offer>strong{display:block;color:var(--teal);font-size:1.1em}
 .trial-offer>span{display:block}
-#pythagoras-demo{padding:1rem;background:#e3e0f7;background-image:none;border:1px solid #c8c4e4;max-width:420px;width:100%;margin:auto}
+#pythagoras-demo{padding:1rem;background:#faf5e8;background-image:none;border:1px solid #c7d9db;max-width:420px;width:100%;margin:auto}
 #pythagoras-demo svg{direction:ltr;overflow:visible}
-#pythagoras-demo .square-outline{stroke:#fff;stroke-width:3;stroke-linejoin:round}
-#pythagoras-demo .area-label{font-size:20px;font-weight:700;fill:#263b64;paint-order:stroke;stroke:#f7f5ff;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
-#pythagoras-demo .side-label{font-size:14px;font-weight:600;fill:#34445b;paint-order:stroke;stroke:#f9f8ff;stroke-width:3px}
-#pythagoras-demo .demo-equation{display:block;direction:ltr;unicode-bidi:isolate;text-align:center;font-size:1.55rem;font-weight:700;margin:.25rem 0;color:#253d6a}
+#pythagoras-demo .square-outline{stroke:#faf5e8;stroke-width:3;stroke-linejoin:round}
+#pythagoras-demo .area-label{font-size:20px;font-weight:700;fill:#182e43;paint-order:stroke;stroke:#faf5e8;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+#pythagoras-demo .side-label{font-size:14px;font-weight:600;fill:#182e43;paint-order:stroke;stroke:#faf5e8;stroke-width:3px}
+#pythagoras-demo .demo-equation{display:block;direction:ltr;unicode-bidi:isolate;text-align:center;font-size:1.55rem;font-weight:700;margin:.25rem 0;color:#182e43}
 #pythagoras-demo figcaption{font-size:.94rem;line-height:1.5;font-weight:400}
 #pythagoras-demo figcaption strong{display:block;font-size:1.05rem;margin-bottom:.2rem}
-#pythagoras-demo #replay{min-height:36px;background:#f8f6ff}
+#pythagoras-demo #replay{min-height:36px;background:#faf5e8}
 @media(max-width:650px){#pythagoras-demo{max-width:340px}}
 </style>
 <header><strong>ברק רוט</strong><a href="tel:+972542049240" dir="ltr">054-204-9240</a></header>
@@ -68,14 +68,14 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
   <svg viewBox="0 0 350 338" role="img" aria-labelledby="pythagoras-title pythagoras-desc" xmlns="http://www.w3.org/2000/svg">
     <title id="pythagoras-title">המחשה של משפט פיתגורס</title>
     <desc id="pythagoras-desc">משולש ישר זווית עם צלעות ביחס של שלוש, ארבע וחמש. שש עשרה משבצות מהריבוע הגדול שעל הניצב ותשע משבצות מהריבוע הקטן עוברות וממלאות את עשרים וחמש המשבצות בריבוע שעל היתר.</desc>
-    <polygon class="square-outline" points="100,176 196,104 124,8 28,80" fill="#c7d7ef"/>
-    <polygon class="square-outline" points="196,104 250,176 322,122 268,50" fill="#c5e0ee"/>
-    <rect class="square-outline" x="100" y="176" width="150" height="150" fill="#f0edf9"/>
-    <g stroke="#d8d5eb" stroke-width="1" fill="none">
+    <polygon class="square-outline" points="100,176 196,104 124,8 28,80" fill="#d5e6db"/>
+    <polygon class="square-outline" points="196,104 250,176 322,122 268,50" fill="#f8e6af"/>
+    <rect class="square-outline" x="100" y="176" width="150" height="150" fill="#faf5e8"/>
+    <g stroke="#c7d9db" stroke-width="1" fill="none">
       <path d="M130 176V326 M160 176V326 M190 176V326 M220 176V326 M100 206H250 M100 236H250 M100 266H250 M100 296H250"/>
     </g>
-    <polygon points="100,176 196,104 250,176" fill="#fcfbff" stroke="#52637c" stroke-width="1.6" stroke-linejoin="round"/>
-    <path d="M185.6 111.8 L193.4 122.2 L203.8 114.4" fill="none" stroke="#52637c" stroke-width="1.6"/>
+    <polygon points="100,176 196,104 250,176" fill="#faf5e8" stroke="#182e43" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M185.6 111.8 L193.4 122.2 L203.8 114.4" fill="none" stroke="#182e43" stroke-width="1.6"/>
     <g class="side-label" text-anchor="middle">
       <text x="150" y="148">b</text>
       <text x="222" y="148">a</text>
@@ -105,7 +105,7 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
       const el=document.createElementNS(ns,'rect');
       el.setAttribute('x','-15');el.setAttribute('y','-15');
       el.setAttribute('width','30');el.setAttribute('height','30');
-      el.setAttribute('fill',color);el.setAttribute('stroke','#f7f9ff');
+      el.setAttribute('fill',color);el.setAttribute('stroke','#faf5e8');
       el.setAttribute('stroke-width','0.8');
       layer.appendChild(el);
       tiles.push({el,x:origin[0]+(col+.5)*u[0]+(row+.5)*v[0],
@@ -114,8 +114,8 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
         delay:900+i*145});
     }
   }
-  makeSquare(4,[100,176],[24,-18],[-18,-24],-36.86989765,'#467fbd');
-  makeSquare(3,[196,104],[18,24],[24,-18],53.13010235,'#65afd5');
+  makeSquare(4,[100,176],[24,-18],[-18,-24],-36.86989765,'#006956');
+  makeSquare(3,[196,104],[18,24],[24,-18],53.13010235,'#efc658');
   const duration=1050;
   const end=tiles[tiles.length-1].delay+duration;
   let frame=0;
@@ -180,4 +180,4 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
  render();
 })();
 </script></section></main>
-<footer><span class="footer-price">שיעור ניסיון בזום – 75 ₪ ל־60 דקות</span><a href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לפרטים ולתיאום שיעור</a></footer></html>
+<footer><a href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לפרטים ולתיאום שיעור</a></footer></html>
