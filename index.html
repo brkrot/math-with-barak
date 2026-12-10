@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="מתמטיקה עם ברק רוט | שיעורים פרטיים לחטיבה ולתיכון">
-<meta property="og:description" content="שיעור היכרות בזום · 60 דקות · 75 ₪. תרגול אישי והכנה לבגרות עד 5 יחידות">
+<meta property="og:description" content="שיעורים בזום לחטיבה ולתיכון. 150 ₪ ל־60 דקות, ושיעור ניסיון בחצי מחיר – 75 ₪. הכנה לבגרות עד 5 יחידות">
 <meta property="og:url" content="https://brkrot.github.io/math-with-barak/">
 <meta property="og:image" content="https://brkrot.github.io/math-with-barak/barak.jpg">
 <meta property="og:image:alt" content="ברק רוט, מורה פרטי למתמטיקה">
@@ -36,54 +36,115 @@ ul{padding-inline-start:1.3rem}li::marker{color:var(--clay)}
 footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem}.footer-price{margin-block-start:.4rem}
 @media(max-width:650px){.hero,.details{grid-template-columns:1fr;gap:1.7rem}figure{max-width:320px;width:96%;margin:auto}header{font-size:.92rem}}
 #replay{display:block;margin:.5rem auto 0;font:inherit;font-size:.9rem;color:var(--teal);background:var(--paper);border:1px solid currentColor;border-radius:4px;padding:.2rem .7rem;cursor:pointer}
- .portrait{width:92px;height:92px;border-radius:50%;object-fit:cover}.sample{border-top:2px solid;padding:2rem 0;max-width:100%}.sample details{padding:.6rem 0;border-bottom:1px solid var(--grid)}summary{cursor:pointer;color:var(--teal);font-weight:bold}#solution button{font:inherit;color:var(--teal);background:var(--paper);border:1px solid var(--teal);border-radius:5px;padding:.3em .65em;margin:.4em 0;cursor:pointer}#solution button:disabled{opacity:.5}#walksteps li{margin:.5rem 0}#counter{font-size:.9rem} #solution svg{margin:1rem auto;direction:ltr}#solution path[data-at]{stroke-dasharray:1;stroke-dashoffset:0}#solution [data-at]{visibility:hidden}#solution [data-at].shown{visibility:visible}#walksteps .equation{display:block;direction:ltr;unicode-bidi:isolate;text-align:center;font-size:clamp(1rem,3.8vw,1.25rem);font-weight:600;margin:.5rem 0;padding:.25rem;background:rgba(199,217,219,.25);border-radius:5px}#controls{margin-top:1rem}#controls>div{display:flex;flex-wrap:wrap;gap:.5rem}#controls[hidden]{display:none}@media(prefers-reduced-motion:no-preference){#solution path[data-at].enter{animation:drawWalk 1.15s ease-in-out both}#solution text[data-at].enter,#walksteps li.enter{animation:appear .45s ease-out both}@keyframes drawWalk{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}</style>
+ .portrait{width:92px;height:92px;border-radius:50%;object-fit:cover}.sample{border-top:2px solid;padding:2rem 0;max-width:100%}.sample details{padding:.6rem 0;border-bottom:1px solid var(--grid)}summary{cursor:pointer;color:var(--teal);font-weight:bold}#solution button{font:inherit;color:var(--teal);background:var(--paper);border:1px solid var(--teal);border-radius:5px;padding:.3em .65em;margin:.4em 0;cursor:pointer}#solution button:disabled{opacity:.5}#walksteps li{margin:.5rem 0}#counter{font-size:.9rem} #solution svg{margin:1rem auto;direction:ltr}#solution path[data-at]{stroke-dasharray:1;stroke-dashoffset:0}#solution [data-at]{visibility:hidden}#solution [data-at].shown{visibility:visible}#walksteps .equation{display:block;direction:ltr;unicode-bidi:isolate;text-align:center;font-size:clamp(1rem,3.8vw,1.25rem);font-weight:600;margin:.5rem 0;padding:.25rem;background:rgba(199,217,219,.25);border-radius:5px}#controls{margin-top:1rem}#controls>div{display:flex;flex-wrap:wrap;gap:.5rem}#controls[hidden]{display:none}@media(prefers-reduced-motion:no-preference){#solution path[data-at].enter{animation:drawWalk 1.15s ease-in-out both}#solution text[data-at].enter,#walksteps li.enter{animation:appear .45s ease-out both}@keyframes drawWalk{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
+.lesson-pricing{margin:0 0 1.4rem;line-height:1.55}
+.lesson-pricing p{margin:.35rem 0}
+.lesson-mode{font-weight:600}
+.regular-price strong{font-size:1.25em}
+.trial-offer{margin-top:.8rem;padding:.65rem .9rem;border-inline-start:4px solid var(--gold);background:rgba(239,198,88,.18);border-radius:4px}
+.trial-offer>strong{display:block;color:var(--teal);font-size:1.1em}
+.trial-offer>span{display:block}
+#pythagoras-demo{padding:1rem;background:#e3e0f7;background-image:none;border:1px solid #c8c4e4;max-width:420px;width:100%;margin:auto}
+#pythagoras-demo svg{direction:ltr;overflow:visible}
+#pythagoras-demo .square-outline{stroke:#fff;stroke-width:3;stroke-linejoin:round}
+#pythagoras-demo .area-label{font-size:20px;font-weight:700;fill:#263b64;paint-order:stroke;stroke:#f7f5ff;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+#pythagoras-demo .side-label{font-size:14px;font-weight:600;fill:#34445b;paint-order:stroke;stroke:#f9f8ff;stroke-width:3px}
+#pythagoras-demo .demo-equation{display:block;direction:ltr;unicode-bidi:isolate;text-align:center;font-size:1.55rem;font-weight:700;margin:.25rem 0;color:#253d6a}
+#pythagoras-demo figcaption{font-size:.94rem;line-height:1.5;font-weight:400}
+#pythagoras-demo figcaption strong{display:block;font-size:1.05rem;margin-bottom:.2rem}
+#pythagoras-demo #replay{min-height:36px;background:#f8f6ff}
+@media(max-width:650px){#pythagoras-demo{max-width:340px}}
+</style>
 <header><strong>ברק רוט</strong><a href="tel:+972542049240" dir="ltr">054-204-9240</a></header>
-<main><section class="hero"><div><span class="eyebrow">כל השיעורים מתקיימים בזום · לחטיבה ולתיכון</span>
+<main><section class="hero"><div><span class="eyebrow">שיעורים פרטיים לחטיבה ולתיכון</span>
 <img class="portrait" src="barak.jpg" width="92" height="92" alt="ברק רוט"><h1>מתמטיקה<br><mark>עם ברק</mark></h1>
-<p><strong>שיעור היכרות בזום · 60 דקות · 75 ₪</strong><br>50% הנחה לשיעור הראשון. שיעור רגיל של שעה עולה 150 ₪</p>
-<a class="cta" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לתיאום שיעור היכרות בוואטסאפ</a></div>
-<figure id="circle-wave">
-<svg viewBox="0 0 350 150" role="img" aria-label="נקודה מסתובבת במעגל וגובהה מצייר גל סינוס">
-<path d="M8 75H342 M125 20V130" stroke="var(--ink)" opacity=".4"/>
-<circle cx="58" cy="75" r="44" fill="none" stroke="var(--teal)" stroke-width="2.5"/>
-<line id="radius" x1="58" y1="75" x2="102" y2="75" stroke="var(--teal)" stroke-width="2"/>
-<line id="guide" stroke="var(--clay)" stroke-dasharray="3 4"/>
-<path id="wave" fill="none" stroke="var(--clay)" stroke-width="3"/>
-<circle id="orbit" r="5" fill="var(--teal)"/><circle id="pen" r="4" fill="var(--clay)"/>
-</svg><figcaption>איך מעגל מצייר גל סינוס?</figcaption>
-<button type="button" id="replay">הפעלה מחדש ↻</button></figure>
+<div class="lesson-pricing">
+  <p class="lesson-mode">כל השיעורים מתקיימים בזום</p>
+  <p class="regular-price">שיעור של 60 דקות – <strong>150 ₪</strong></p>
+  <div class="trial-offer"><strong>50% הנחה לשיעור ניסיון</strong><span>שיעור ראשון של 60 דקות ב־<strong>75 ₪ בלבד</strong></span></div>
+</div>
+<a class="cta" href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לתיאום שיעור ניסיון בוואטסאפ</a></div>
+<figure id="pythagoras-demo">
+  <svg viewBox="0 0 350 338" role="img" aria-labelledby="pythagoras-title pythagoras-desc" xmlns="http://www.w3.org/2000/svg">
+    <title id="pythagoras-title">המחשה של משפט פיתגורס</title>
+    <desc id="pythagoras-desc">משולש ישר זווית עם צלעות ביחס של שלוש, ארבע וחמש. שש עשרה משבצות מהריבוע הגדול שעל הניצב ותשע משבצות מהריבוע הקטן עוברות וממלאות את עשרים וחמש המשבצות בריבוע שעל היתר.</desc>
+    <polygon class="square-outline" points="100,176 196,104 124,8 28,80" fill="#c7d7ef"/>
+    <polygon class="square-outline" points="196,104 250,176 322,122 268,50" fill="#c5e0ee"/>
+    <rect class="square-outline" x="100" y="176" width="150" height="150" fill="#f0edf9"/>
+    <g stroke="#d8d5eb" stroke-width="1" fill="none">
+      <path d="M130 176V326 M160 176V326 M190 176V326 M220 176V326 M100 206H250 M100 236H250 M100 266H250 M100 296H250"/>
+    </g>
+    <polygon points="100,176 196,104 250,176" fill="#fcfbff" stroke="#52637c" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M185.6 111.8 L193.4 122.2 L203.8 114.4" fill="none" stroke="#52637c" stroke-width="1.6"/>
+    <g class="side-label" text-anchor="middle">
+      <text x="150" y="148">b</text>
+      <text x="222" y="148">a</text>
+      <text x="175" y="171">c</text>
+    </g>
+    <g id="pythagoras-tiles" aria-hidden="true"></g>
+    <g class="area-label" text-anchor="middle" dominant-baseline="middle">
+      <text x="112" y="92">b²</text>
+      <text x="259" y="113">a²</text>
+      <text x="175" y="251">c²</text>
+    </g>
+  </svg>
+  <bdi class="demo-equation" dir="ltr">a² + b² = c²</bdi>
+  <figcaption><strong>משפט פיתגורס – רואים את המתמטיקה בעיניים</strong>סכום שטחי הריבועים הבנויים על הניצבים שווה לשטח הריבוע הבנוי על היתר.</figcaption>
+  <button type="button" id="replay">הפעלה מחדש ↻</button>
+</figure>
 <script>
 (() => {
-  const get = id => document.getElementById(id);
-  const set = (id, attrs) => Object.entries(attrs).forEach(([key, value]) => get(id).setAttribute(key, value));
-  const height = t => 75 - 44 * Math.sin(2 * Math.PI * t);
-  function draw(t) {
-    const x = 58 + 44 * Math.cos(2 * Math.PI * t);
-    const y = height(t);
-    const end = 125 + 205 * t;
-    set('radius', {x2:x, y2:y});
-    set('orbit', {cx:x, cy:y});
-    set('pen', {cx:end, cy:y});
-    set('guide', {x1:x, y1:y, x2:end, y2:y});
-    let path = 'M125 75';
-    for (let i = 1; i < 120 * t; i++) path += ' L' + (125 + 205*i/120) + ' ' + height(i/120);
-    set('wave', {d:path + ' L' + end + ' ' + y});
-  }
-  let frame;
-  function play() {
-    cancelAnimationFrame(frame);
-    draw(0);
-    const start = performance.now();
-    function tick(now) {
-      const t = Math.min(1, Math.max(0, (now-start)/4800));
-      draw(t);
-      if (t < 1) frame = requestAnimationFrame(tick);
+  const layer=document.getElementById('pythagoras-tiles');
+  const button=document.getElementById('replay');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const ns='http://www.w3.org/2000/svg';
+  const tiles=[];
+  function makeSquare(n, origin, u, v, angle, color) {
+    for(let row=0;row<n;row++) for(let col=0;col<n;col++){
+      const i=tiles.length;
+      const el=document.createElementNS(ns,'rect');
+      el.setAttribute('x','-15');el.setAttribute('y','-15');
+      el.setAttribute('width','30');el.setAttribute('height','30');
+      el.setAttribute('fill',color);el.setAttribute('stroke','#f7f9ff');
+      el.setAttribute('stroke-width','0.8');
+      layer.appendChild(el);
+      tiles.push({el,x:origin[0]+(col+.5)*u[0]+(row+.5)*v[0],
+        y:origin[1]+(col+.5)*u[1]+(row+.5)*v[1],angle,
+        tx:115+30*(i%5),ty:191+30*Math.floor(i/5),
+        delay:900+i*145});
     }
-    frame = requestAnimationFrame(tick);
   }
-  get('replay').onclick = play;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) draw(1);
-  else play();
+  makeSquare(4,[100,176],[24,-18],[-18,-24],-36.86989765,'#467fbd');
+  makeSquare(3,[196,104],[18,24],[24,-18],53.13010235,'#65afd5');
+  const duration=1050;
+  const end=tiles[tiles.length-1].delay+duration;
+  let frame=0;
+  const smooth=t=>t*t*(3-2*t);
+  function draw(ms){
+    for(const tile of tiles){
+      const p=Math.max(0,Math.min(1,(ms-tile.delay)/duration));
+      const t=smooth(p);
+      const x=tile.x+(tile.tx-tile.x)*t;
+      const y=tile.y+(tile.ty-tile.y)*t-12*Math.sin(Math.PI*t);
+      tile.el.setAttribute('transform','translate('+x+' '+y+') rotate('+tile.angle*(1-t)+')');
+    }
+  }
+  function play(){
+    cancelAnimationFrame(frame);
+    if(reduce.matches){draw(end);return;}
+    draw(0);
+    let start;
+    function tick(now){
+      if(start===undefined)start=now;
+      const elapsed=Math.min(end,now-start);
+      draw(elapsed);
+      if(elapsed<end)frame=requestAnimationFrame(tick);
+    }
+    frame=requestAnimationFrame(tick);
+  }
+  button.addEventListener('click',play);
+  reduce.addEventListener?.('change',()=>{cancelAnimationFrame(frame);if(reduce.matches)draw(end);else play();});
+  play();
 })();
 </script></section>
 <section class="details"><div><h2>על מה נעבוד?</h2><ul><li>השלמת פערים בחומר של החטיבה והתיכון</li><li>תרגול שאלות משיעורי הבית והכנה למבחנים</li><li>הכנה לבגרות במתמטיקה ב־3, 4 ו־5 יחידות</li></ul></div>
@@ -119,4 +180,4 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
  render();
 })();
 </script></section></main>
-<footer><span class="footer-price">שיעור היכרות · 60 דקות · 75 ₪</span><a href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לפרטים ולתיאום שיעור</a></footer></html>
+<footer><span class="footer-price">שיעור ניסיון בזום – 75 ₪ ל־60 דקות</span><a href="https://wa.me/972542049240?text=%D7%94%D7%99%D7%99%20%D7%91%D7%A8%D7%A7%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D%20%D7%A4%D7%A8%D7%98%D7%99%D7%99%D7%9D%20%D7%91%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%20%F0%9F%98%8A">לפרטים ולתיאום שיעור</a></footer></html>
