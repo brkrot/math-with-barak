@@ -54,6 +54,17 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
 #pythagoras-demo figcaption strong{display:block;font-size:1.05rem;margin-bottom:.2rem}
 #pythagoras-demo #replay{min-height:36px;background:#faf5e8}
 @media(max-width:650px){#pythagoras-demo{max-width:340px}}
+
+/* Stable walkthrough toolbar and responsive explanation layout */
+#controls{position:sticky;top:0;z-index:5;background:var(--paper);margin:1rem 0 .75rem;padding:.55rem 0 .65rem;border-bottom:1px solid var(--grid)}
+#controls>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;max-width:490px}
+#controls button{margin:0;min-height:44px;font-size:.92rem;line-height:1.25;padding:.5rem .3rem}
+#controls #nextStep:not(:disabled){background:var(--teal);color:var(--paper);font-weight:700}
+#counter{display:block;margin-bottom:.4rem;min-height:1.5em}
+.walk-layout{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:1.5rem;align-items:start}
+#solution .walk-layout svg{margin:.5rem auto 0}
+#walksteps{min-width:0;margin:.5rem 0 0;padding-inline-start:1.5rem}
+@media(max-width:650px){.walk-layout{grid-template-columns:1fr;gap:.65rem}#solution .walk-layout svg{max-width:300px!important}#controls button{font-size:.84rem}}
 </style>
 <header><strong>ברק רוט</strong><a href="tel:+972542049240" dir="ltr">054-204-9240</a></header>
 <main><section class="hero"><div><span class="eyebrow">שיעורים פרטיים לחטיבה ולתיכון</span>
@@ -150,12 +161,14 @@ footer{border-top:1px solid;border-bottom:0;flex-wrap:wrap;padding:2rem 0 2.5rem
 <section class="details"><div><h2>על מה נעבוד?</h2><ul><li>השלמת פערים בחומר של החטיבה והתיכון</li><li>תרגול שאלות משיעורי הבית והכנה למבחנים</li><li>הכנה לבגרות במתמטיקה ב־3, 4 ו־5 יחידות</li></ul></div>
 <div><h2>נעים להכיר</h2><p>אני ברק רוט, מהנדס חשמל ומחשבים. אני מלמד תלמידי חטיבה ותיכון בזום, כולל הכנה לבגרות עד 5 יחידות.</p></div></section><section class="details"><div><h2>מה להביא לשיעור הראשון?</h2><p>אפשר לשלוח לי תרגיל שנתקעתם בו או להביא מבחן שחזר. גם אם קשה להגיד בדיוק איפה הסתבכתם, נמצא יחד מאיפה להתחיל.</p></div><div><h2>ומה בסוף השיעור?</h2><p>תנסו לפתור שאלה דומה בעצמכם. נראה איזה צעד כבר מסתדר ומה כדאי לתרגל עד הפעם הבאה.</p></div></section>
 <section class="sample"><h2>נסו רגע בעצמכם</h2><p>הלכתם 3 מטרים צפונה ואז 4 מטרים מזרחה. כמה מטרים תחסכו אם תחזרו לנקודת ההתחלה בקו ישר במקום לחזור באותה דרך?</p><details><summary>רמז קטן</summary><p>ציירו את שתי ההליכות כמו האות ר׳ וחברו את נקודות הקצה. איזו צלע במשולש היא הדרך הישירה?</p></details><details id="solution"><summary>נפתור יחד</summary>
+<div id="controls" hidden><span aria-live="polite" id="counter"></span><div><button type="button" id="nextStep">השלב הבא</button> <button type="button" id="autoWalk">הריצו הכול</button> <button type="button" id="resetWalk">מההתחלה</button></div></div>
+<div class="walk-layout">
 <svg viewBox="0 0 320 210" style="max-width:420px" role="img" aria-label="מסלול ההליכה צפונה ואז מזרחה וקיצור הדרך האלכסוני">
 <g fill="none" stroke-width="4" stroke-linecap="round">
 <path pathLength="1" data-at="1" d="M50 165V45" stroke="var(--teal)"/><path pathLength="1" data-at="2" d="M50 45H210" stroke="var(--teal)"/><path pathLength="1" data-at="3" d="M210 45L50 165" stroke="var(--clay)"/><path pathLength="1" data-at="3" d="M50 59H64V45" stroke="var(--ink)" stroke-width="2"/>
 </g><g fill="var(--ink)" text-anchor="middle" font-size="15"><circle cx="50" cy="165" r="4"/><text x="50" y="190">התחלה</text><text data-at="1" x="28" y="103">3 מ׳</text><text data-at="2" x="130" y="32">4 מ׳</text><text data-at="4" x="152" y="119">5 מ׳</text></g></svg>
 <ol id="walksteps"><li>הולכים 3 מטרים צפונה.</li><li>פונים 4 מטרים מזרחה. אורך הדרך שעברנו במטרים:<bdi class="equation" dir="ltr">3 + 4 = 7</bdi></li><li>בחזרה הולכים באלכסון. נוצר משולש ישר־זווית, ולכן אפשר לחשב את היתר בעזרת משפט פיתגורס.</li><li>נחשב את אורך היתר:<bdi class="equation" dir="ltr">x² = 3² + 4² = 25</bdi>נוציא שורש:<bdi class="equation" dir="ltr">x = √25 = 5</bdi>אורך הדרך הישירה הוא 5 מטרים.</li><li>נשווה בין אורכי שתי הדרכים:<bdi class="equation" dir="ltr">7 − 5 = 2</bdi>בדרך הישירה חוסכים <strong>2 מטרים</strong>.</li></ol>
-<div id="controls" hidden><span aria-live="polite" id="counter"></span><div><button type="button" id="nextStep">השלב הבא</button> <button type="button" id="autoWalk">הריצו הכול</button> <button type="button" id="resetWalk">מההתחלה</button></div></div>
+</div>
 </details>
 <script>
 (() => {
